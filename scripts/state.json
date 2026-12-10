@@ -1,6 +1,6 @@
 {
  "github": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "created": "2020-04-15",
   "days": {
    "2020-01-01": 0,
@@ -2536,18 +2536,19 @@
    "2026-12-05": 267,
    "2026-12-06": 255,
    "2026-12-07": 150,
-   "2026-12-08": 90,
-   "2026-12-09": 35
+   "2026-12-08": 98,
+   "2026-12-09": 64,
+   "2026-12-10": 38
   },
   "repos": 14,
   "stars": 2
  },
  "npm": {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "downloads": {
-   "@citron-systems/citron-ds": 1685,
-   "@citron-systems/citron-ui": 3921,
-   "@nexcomponent/lib": 2192
+   "@citron-systems/citron-ds": 1688,
+   "@citron-systems/citron-ui": 3924,
+   "@nexcomponent/lib": 2190
   }
  }
 }
