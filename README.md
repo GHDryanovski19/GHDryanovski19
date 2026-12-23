@@ -7,13 +7,13 @@
 <a href="https://www.instagram.com/gdryanovski/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-3-dark.svg"><img src="assets/link-3-light.svg" height="44" alt="Instagram"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/stats-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="On GitHub: 15,708 contributions in the last year, 753 on the best day, longest streak 52 days, 17,372 since 2020, 167 active days, 8,621 npm downloads this year"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/stats-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="On GitHub: 15,815 contributions in the last year, 753 on the best day, longest streak 52 days, 17,479 since 2020, 169 active days, 8,621 npm downloads this year"></picture>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/year-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><img src="assets/year-light.svg" width="100%" alt="15,708 contributions in the last year (phone: 15,496 in the last 6 months)"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/year-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><img src="assets/year-light.svg" width="100%" alt="15,815 contributions in the last year (phone: 15,603 in the last 6 months)"></picture>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/month-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/month-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/month-dark.svg"><img src="assets/month-light.svg" width="100%" alt="4,791 contributions in the last 30 days"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/month-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/month-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/month-dark.svg"><img src="assets/month-light.svg" width="100%" alt="4,689 contributions in the last 30 days"></picture>
 
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/years-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/years-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg"><img src="assets/years-light.svg" width="100%" alt="Contributions per year: 2020: 46, 2021: 302, 2022: 356, 2023: 134, 2024: 288, 2025: 538, 2026: 15,708"></picture>
+<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/years-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/years-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg"><img src="assets/years-light.svg" width="100%" alt="Contributions per year: 2020: 46, 2021: 302, 2022: 356, 2023: 134, 2024: 288, 2025: 538, 2026: 15,815"></picture>
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/whoami-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/whoami-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="100%" alt="whoami: georgi, software engineer, Burgas. Disciple of Jesus Christ. Dream: going to be the greatest inventor in the world. Rule: He leads. I only row."></picture>
 
@@ -51,4 +51,4 @@ Microsoft Office Specialist, Word (2020) · <sub>verifiable at certiport.com</su
 
 <p align="center"><sub>Bulgarian, native · English, C1 · German, A2 · <a href="mailto:georgidrianovski@abv.bg">georgidrianovski@abv.bg</a></sub></p>
 
-<p align="center"><sub>Every card is drawn by <code>scripts/build.py</code> and redrawn each night from live GitHub and npm data · Burgas, 22 Dec 2026</sub></p>
+<p align="center"><sub>Every card is drawn by <code>scripts/build.py</code> and redrawn each night from live GitHub and npm data · Burgas, 23 Dec 2026</sub></p>
